@@ -1,0 +1,19 @@
+{
+  "data_dir": "/content/drive/MyDrive/data",
+  "checkpoint": "weights/calories.pt",
+  "history": "weights/history.csv",
+  "seed": 42,
+  "val_fraction": 0.15,
+  "batch_size": 4,
+  "workers": 2,
+  "epochs": 18,
+  "patience": 5,
+  "image_size": 224,
+  "image_model": "resnet50",
+  "text_model": "distilbert/distilbert-base-uncased",
+  "max_length": 96,
+  "hidden_dim": 256,
+  "image_lr": 5e-05,
+  "text_lr": 2e-05,
+  "head_lr": 0.0005
+}

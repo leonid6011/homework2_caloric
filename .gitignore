@@ -1,0 +1,14 @@
+/data/
+*.zip
+*.pt
+*.pth
+/weights/**/*.tmp
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+.env
+.DS_Store
+._*
+__MACOSX/
