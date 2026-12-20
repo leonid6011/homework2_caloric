@@ -1,0 +1,7 @@
+{
+  "test_mae": 70.63959503173828,
+  "baseline_mae": 167.35272216796875,
+  "best_val_mae": 54.330657958984375,
+  "best_epoch": 13,
+  "target_reached": false
+}
